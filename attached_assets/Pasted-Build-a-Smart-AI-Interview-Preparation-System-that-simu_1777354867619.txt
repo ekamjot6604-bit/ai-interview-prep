@@ -1,0 +1,58 @@
+Build a Smart AI Interview Preparation System that simulates real interview scenarios and provides intelligent feedback based on user responses.
+
+The system should support both text and voice input. Users must be able to select a job role (e.g., software engineer, data analyst, HR) and receive relevant interview questions dynamically. Questions should include behavioral, technical, and situational types.
+
+Core Functional Requirements:
+
+Question Generation Module
+Generate interview questions based on selected job role and difficulty level
+Include follow-up questions depending on previous answers
+Maintain a diverse question bank and avoid repetition
+Answer Input Module
+Allow users to answer via text input
+Allow users to record voice responses
+Convert voice input into text for processing
+Store responses for analysis and history
+NLP-Based Answer Analysis
+Analyze grammar, sentence structure, and clarity
+Evaluate keyword relevance based on expected answers
+Measure answer completeness and topic coverage
+Detect filler words, hesitation patterns, and weak phrasing
+Perform sentiment and confidence analysis
+Feedback System
+Provide detailed feedback for each answer including:
+Grammar corrections
+Suggested improvements
+Missing key points
+Better phrasing examples
+Assign a score to each answer (e.g., 0–100)
+Show strengths and weaknesses
+Mock Interview Simulation
+Conduct full-length mock interviews with multiple questions
+Track timing for each response
+Simulate real interview flow with transitions
+Provide final performance report after session
+Performance Dashboard
+Show past interview history
+Display progress over time
+Highlight improvement areas
+Provide analytics such as average score, confidence level, and response quality
+Personalization System
+Adapt question difficulty based on user performance
+Recommend topics for improvement
+Suggest practice questions based on weak areas
+Report Generation
+Generate a complete interview report at the end of each session
+Include scores, feedback, and improvement tips
+Provide a downloadable summary
+User Experience Requirements
+Simple and intuitive interface
+Clear navigation between practice, mock interview, and reports
+Real-time feedback where applicable
+Optional Enhancements
+Emotion detection from voice
+Real-time speech pacing analysis
+AI-generated ideal answers for comparison
+Leaderboard or scoring comparison system
+
+The system should behave like a real interview coach, providing constructive, actionable, and personalized feedback to help users improve their communication, confidence, and answer quality over time.
